@@ -20,7 +20,7 @@
   <Category>Tools:Utilities, Productivity:</Category>
   <WebUI>http://[IP]:[PORT:3000]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/Goodhall-Solutions/unraid-templates/main/tagaris.xml</TemplateURL>
-  <Icon>https://tagaris.co.uk/images/favicons/apple-touch-icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Goodhall-Solutions-ltd/unraid-templates/main/images/tagaris-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
